@@ -1,0 +1,4 @@
+- SQL index optimization
+- SOLID principles
+- Design patterns
+- N+1 problem with ORM
