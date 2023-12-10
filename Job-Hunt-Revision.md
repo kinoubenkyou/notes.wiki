@@ -2,4 +2,6 @@
 - SOLID principles
 - Design patterns
 - N+1 problem with ORM
-- CORS in frontend + backend system
+- CORS
+- CSRF
+- Middlewares
