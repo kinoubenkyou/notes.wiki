@@ -5,3 +5,4 @@
 - CORS
 - CSRF
 - Middlewares
+- Python decorator
