@@ -1,6 +1,6 @@
 Objects of a subclass should be substitutable for objects of the parent class.
 
-For example, we have `Square` derived from `Rectangle`. By their nature, `Rectangle` should have different side lengths for width and height, while `Square` has the same length for all sides and shouldn't have methods to set only width or height. In this case, such inheritance is considered to violate Liskov Substitution principle.
+For example, we have `Square` derived from `Rectangle`. By their nature, `Rectangle` should have different side lengths for width and height, while `Square` has the same length for all sides and shouldn't have methods to set only width or height. Such inheritance violates the principle.
 
 Incorrect:
 ```python
