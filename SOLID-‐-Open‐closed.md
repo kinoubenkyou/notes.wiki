@@ -1,4 +1,4 @@
-Objects should be open for extension but closed for modification.
+Software entities should be open for extension but closed for modification.
 
 For example, we have `Rectangle` derived from `Shape` and `get_area()` in `Shape`. If we implement another shape, it would require modification on `Shape`'s `get_area()`. This violates the principle. Instead we should have `get_area()` in `Rectangle` and when we implement other shapes' class, they should have their own version of `get_area()`.
 
