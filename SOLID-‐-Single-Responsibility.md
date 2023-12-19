@@ -1,5 +1,23 @@
 A class should have only one reason to change.
 
-For example, we have `Rectangle` class and need to output its area. We can simply add a method to calculate and print out area. In this case, the class is considered to violate Single Responsibility principle. To comply with the principle, we can create `Outputter` class to handle printing out while `Rectangle` can keep the calculating.
+For example, we have `Rectangle` and `output()` in it to print out the area. If in the future, the format for `output()` changes, `Rectangle` would change because of a reason not related to being rectangle. This violates the principle. Instead we should have `Outputter` dedicated to the responsibility to output `area` of anything that has such property.
 
-The key here is to foresee potential requirements in the future. If we need another shape, such as `Circle` class, the first design would make the classes having duplicated codes for printing out the area.
+Incorrect:
+```python
+class Rectangle:
+    # ...
+    def output(self):
+        print(self.area)
+
+Rectangle().output()
+```
+
+Correct:
+```python
+class Outputter:
+    @staticmethod
+    def output(object_):
+        print(object_.area)
+
+Outputter.output(Rectangle())
+```
