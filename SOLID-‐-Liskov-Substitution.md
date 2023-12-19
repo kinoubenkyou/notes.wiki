@@ -5,11 +5,15 @@ For example, we have `Square` derived from `Rectangle`. By their nature, `Rectan
 Incorrect:
 ```python
 class Rectangle:
+    # ...
+
     def __init__(self, height, width):
         self.height = height
         self.width = width
 
 class Square(Rectangle):
+    # ...
+
     def __init__(self, side_length):
         super().__init__(side_length, side_length)
 ```
@@ -17,11 +21,15 @@ class Square(Rectangle):
 Correct:
 ```python
 class Rectangle:
+    # ...
+
     def __init__(self, height, width):
         self.height = height
         self.width = width
 
 class Square:
+    # ...
+
     def __init__(self, side_length):
         self.side_length = side_length
 ```
