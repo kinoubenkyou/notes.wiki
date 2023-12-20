@@ -5,8 +5,6 @@ For example, we have `Rectangle` derived from `Shape` and `get_area()` in `Shape
 Incorrect:
 ```python
 class Shape:
-    # ...
-
     def get_area(self):
         if isinstance(self, Rectangle):
             return self.height * self.width
@@ -26,14 +24,10 @@ class Shape:
     # ...
 
 class Circle(Shape):
-    # ...
-
     def get_area(self):
         return math.pi * self.radius ** 2
 
 class Rectangle(Shape):
-    # ...
-
     def get_area(self):
         return self.height * self.width
 ```
