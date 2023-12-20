@@ -4,13 +4,13 @@ For example, we have `Rectangle` derived from `Shape` and `get_area()` in `Shape
 
 Incorrect:
 ```python
-class Rectangle(Shape):
-    # ...
-
 class Shape:
     def get_area(self):
         if isinstance(self, Rectangle):
             return self.height * self.width
+
+class Rectangle(Shape):
+    # ...
 ```
 
 Correct:
