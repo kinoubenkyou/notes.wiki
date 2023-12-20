@@ -1,6 +1,6 @@
 Software entities should be open for extension but closed for modification.
 
-For example, we have `Rectangle` derived from `Shape` and `get_area()` in `Shape`. If we add another shape, it would require modification on `Shape`'s `get_area()`. This violates the principle. Instead we should have `get_area()` in `Rectangle` and when we add other shapes' class, they should have their own version of `get_area()`.
+For example, we have `Rectangle` derived from `Shape` and `get_area()` in `Shape`. If we add another shape, we have to modify `Shape`'s `get_area()`. This violates the principle. Instead we should have `get_area()` in `Rectangle` and when we add other shapes' class, they should have their own version of `get_area()`.
 
 Incorrect:
 ```python
