@@ -1,0 +1,7 @@
+- Python decorator
+- SQL index optimization
+- N+1 problem with ORM
+- CORS
+- CSRF
+- Django middlewares
+- SOLID
