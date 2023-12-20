@@ -1,6 +1,6 @@
 Clients shouldn’t be forced to depend on methods they do not use.
 
-For example, we have `Eagle` derived from `Animal` with `fly()`. In the future, if we add `Duck` and derive it from from `Animal`, we have to add `swim()` to `Animal` and implement it for `Eagle` too. This violates the principle. Instead we should have `Flyable` and `Swimable` separately, with `Eagle` derived from the first and `Duck` from both.
+For example, we have `Eagle` derived from `Animal` with `fly()`. If we add `Duck` and derive it from from `Animal`, we have to add `swim()` to `Animal` and implement it for `Eagle` too. This violates the principle. Instead we should have `Flyable` and `Swimable` separately, with `Eagle` derived from the first and `Duck` from both.
 
 Incorrect:
 ```python
