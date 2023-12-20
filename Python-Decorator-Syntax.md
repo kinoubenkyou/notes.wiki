@@ -1,13 +1,13 @@
 The syntax:
 ```python
 @decorator
-def function()
+def function():
     # ...
 ```
 
 is the same as:
 ```python
-def function()
+def function():
     # ...
 
 function = decorator(function)
@@ -20,7 +20,7 @@ def decorator(function_):
     return function_
 
 @decorator
-def function()
+def function():
     # ...
 ```
 
