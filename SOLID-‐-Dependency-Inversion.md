@@ -1,6 +1,6 @@
 Entities must depend on abstractions, not on concretions.
 
-For example, we have `Chef` that calls method from `Pan`. If we
+For example, we have `cook()` that calls `fry()` in `Pan`. If we add `Pot` with `boil()`, we have to modify it `cook()` to call `boil()`. This violates the principle. Instead we should have `Tool` as an abstraction, and `cook()` should call `prepare()` in it.
 
 Incorrect:
 ```python
@@ -12,15 +12,11 @@ class Pot:
     def boil(self):
         # ...
 
-class Chef:
-    def __init__(self, tool):
-        self.tool = tool
-
-    def cook(self):
-        if isinstance(tool, Pan):
-            self.tool.fry()
-        elif isinstance(tool, Pot):
-            self.tool.boil()
+def cook(tool):
+    if isinstance(tool, Pan):
+        self.tool.fry()
+    elif isinstance(tool, Pot):
+        self.tool.boil()
 ```
 
 Correct:
@@ -38,10 +34,6 @@ class Pot(Tool):
     def prepare(self):
         # ...
 
-class Chef:
-    def __init__(self, tool):
-        self.tool = tool
-
-    def cook(self):
-        self.tool.prepare()
+def cook(tool):
+    self.tool.prepare()
 ```
