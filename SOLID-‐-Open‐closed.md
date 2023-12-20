@@ -8,8 +8,13 @@ class Shape:
     def get_area(self):
         if isinstance(self, Rectangle):
             return self.height * self.width
+        elif isinstance(self, Circle):
+            return pi * self.radius ** 2
 
 class Rectangle(Shape):
+    # ...
+
+class Circle(Shape):
     # ...
 ```
 
@@ -21,4 +26,8 @@ class Shape:
 class Rectangle(Shape):
     def get_area(self):
         return self.height * self.width
+
+class Circle(Shape):
+    def get_area(self):
+        return pi * self.radius ** 2
 ```
