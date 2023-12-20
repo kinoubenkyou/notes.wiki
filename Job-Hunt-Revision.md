@@ -1,5 +1,5 @@
 - ~SOLID~
-- Python decorator
+- ~Python decorator~
 - SQL index optimization
 - N+1 problem with ORM
 - Django middlewares
