@@ -1,6 +1,6 @@
 A class should have only one reason to change.
 
-For example, we have `Rectangle` and `output()` in it to print out the area. In the future, if the format for `output()` changes, `Rectangle` would change because of a reason not related to being rectangle. This violates the principle. Instead we should have `Outputter` dedicated to the responsibility to output area of anything that has such data.
+For example, we have `Rectangle` and `output()` in it to print out the area. If the format for `output()` changes, `Rectangle` would change because of a reason not related to being rectangle. This violates the principle. Instead we should have `Outputter` dedicated to the responsibility to output area of anything that has such data.
 
 Incorrect:
 ```python
