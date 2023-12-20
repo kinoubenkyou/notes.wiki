@@ -5,8 +5,6 @@ For example, we have `Rectangle` and `output()` in it to print out the area. If 
 Incorrect:
 ```python
 class Rectangle:
-    # ...
-
     def output(self):
         print(self.area)
 
@@ -16,8 +14,6 @@ Rectangle().output()
 Correct:
 ```python
 class Outputter:
-    # ...
-
     @staticmethod
     def output(object_):
         print(object_.area)
