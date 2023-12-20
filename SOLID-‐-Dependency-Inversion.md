@@ -1,5 +1,7 @@
 Entities must depend on abstractions, not on concretions.
 
+For example, we have `Chef` that calls method from `Pan`. If we
+
 Incorrect:
 ```python
 class Pan:
