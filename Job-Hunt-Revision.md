@@ -1,6 +1,6 @@
 - ~SOLID~
 - ~Python decorator~
-- SQL index optimization
+- SQL optimization
 - N+1 problem with ORM
 - Django middlewares
 - CSRF
