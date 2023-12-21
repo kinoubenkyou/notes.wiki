@@ -10,4 +10,9 @@ For example, we have an index on `(a, b, c)` and a query condition `WHERE a = 1 
 1. reduce scan based on a and b constraints
 2. then scan each entry in index for c constraint
 
-B-tree index also helps queries with ordering. For example, index on `(a ASC, b DESC)` helps ordering starts with `ORDER BY a ASC, b DESC` or `ORDER BY a DESC, b ASC`
+B-tree index also helps queries with ordering. For example, index on `(a, b, c)` helps ordering starts with:
+
+- `ORDER BY a, b`
+- `ORDER BY a, b, c`
+- `ORDER BY a DESC, b DESC`
+- `ORDER BY a DESC, b DESC, c DESC`
