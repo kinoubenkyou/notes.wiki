@@ -27,10 +27,10 @@ def function():
 To access the decorated function's parameters, we need a wrapper:
 ```python
 def decorator(function_):
-    def wrapper(*args, **kwargs)
+    def inner(*args, **kwargs)
         # ...
         return function_(*args, **kwargs)
-    return wrapper
+    return inner
 
 @decorator
 def function(*args, **kwargs):
