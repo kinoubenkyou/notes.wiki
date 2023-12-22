@@ -1,5 +1,5 @@
 - ~SOLID~
-- ~Python decorator~
+- ~Python decorator syntax~
 - ~SQL index~
 - ~Django ORM N+1~
 - ~Django middlewares~
