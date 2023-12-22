@@ -1,4 +1,4 @@
-Middlewares are components used to process the request or process the response, before or after views. They are a list configured in `settings.MIDDLEWARE` and can be written as function or class.
+Middlewares are components used to process the request or process the response, before or after views. They are a list configured in `settings.MIDDLEWARE` and can be written as functions or classes.
 
 As functions, a middleware takes a single callable argument, which is the next middleware or the view, and return it. To process the request or the response, we need a wrapper:
 
