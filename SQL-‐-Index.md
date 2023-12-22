@@ -12,7 +12,9 @@ For example, we have an index on `(a, b, c)` and a query condition `WHERE a = 1 
 
 B-tree index also helps queries with ordering. For example, index on `(a, b, c)` helps ordering starts with:
 
+- `ORDER BY a`
 - `ORDER BY a, b`
 - `ORDER BY a, b, c`
+- `ORDER BY a DESC`
 - `ORDER BY a DESC, b DESC`
 - `ORDER BY a DESC, b DESC, c DESC`
