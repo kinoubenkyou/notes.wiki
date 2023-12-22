@@ -1,6 +1,6 @@
 - ~SOLID~
 - ~Python decorator~
-- ~SQL optimization~
+- ~SQL index~
 - ~Django ORM N+1~
 - ~Django middlewares~
 - CSRF
