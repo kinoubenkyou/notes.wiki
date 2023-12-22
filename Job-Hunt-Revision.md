@@ -1,7 +1,7 @@
 - ~SOLID~
 - ~Python decorator~
 - ~SQL optimization~
-- ~N+1 problem with ORM~
-- Django middlewares
+- ~Django ORM N+1~
+- ~Django middlewares~
 - CSRF
 - CORS
