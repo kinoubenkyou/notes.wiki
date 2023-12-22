@@ -21,7 +21,7 @@ class Middleware:
 
     def __call__(self, request):
         # ...
-        response = callable_(request)
+        response = self.callable_(request)
         # ...
         return response
 ```
