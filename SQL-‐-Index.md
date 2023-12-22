@@ -18,3 +18,5 @@ B-tree index also helps queries with ordering. For example, index on `(a, b, c)`
 - `ORDER BY a DESC`
 - `ORDER BY a DESC, b DESC`
 - `ORDER BY a DESC, b DESC, c DESC`
+
+To know which columns to index, we shouldn't do premature optimization. Instead we should check production's statistic on which queries need to improve. Index on foreign keys usually helps where we query from joined tables.
