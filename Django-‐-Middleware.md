@@ -1,6 +1,6 @@
-Middlewares are components used to process the request or process the response, before or after views. They are a list configured in `settings.MIDDLEWARE` and can be written as functions or classes.
+Middlewares are components used to process the request or process the response, before or after views. They are a list configured in `settings.MIDDLEWARE` and can be written as a function or a classe.
 
-As functions, a middleware takes a single callable argument, which is the next middleware or the view, and return it. To process the request or the response, we need a wrapper:
+As a function, a middleware takes a single callable argument, which is the next middleware or the view, and return it. To process the request or the response, we need a wrapper:
 
 ```python
 def middleware(callable_):
@@ -12,7 +12,7 @@ def middleware(callable_):
     return wrapper
 ```
 
-As classes, a middleware initializes with a single callable argument, which is also the next middleware or the view. Its instance is callable and we process the request or the response inside the call:
+As a class, a middleware initializes with a single callable argument, which is also the next middleware or the view. Its instance is callable and we process the request or the response inside the call:
 
 ```python
 class Middleware:
