@@ -1,3 +1,3 @@
-Cross-site request forgery is the type of attack where unwanted actions are triggered from outside trusting webapps.
+Cross-site request forgery (CSRF or XSRF) is the type of attacks where an user executes unwanted actions on web applications.
 
-A common case is where a website uses cookie-based authentication. Most browsers automatically include all of a website's cookies when sending requests. This allows another website to have a link
+For example, the user clicks on a link on an attacker's website, which is actually a malicious POST request to our website. Our system cannot know if the request is intended by the user, even with authentication, because browsers automatically included credentials to the request.
