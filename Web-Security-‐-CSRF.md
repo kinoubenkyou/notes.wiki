@@ -16,13 +16,13 @@ In Double Submit Cookies approach, ???
 
 There several places for the token:
 
-|server store|request cookie|request header|request body|vulnerable|Synchronizer Token Pattern|Double Submit Cookies|
-|-|-|-|-|-|-|-|
-|x|x| | |x| | |
-|x| |x| | |x| |
-|x| | |x| |x| |
-| |x|x| | | |x|
-| |x| |x| | |x|
-| | |x|x| | | |
+||server store|request cookie|request header|request body|vulnerable|
+|-|-|-|-|-|-|
+||x|x| | |x|
+|Synchronizer Token Pattern|x| |x| | |
+|Synchronizer Token Pattern|x| | |x| |
+|Double Submit Cookies| |x|x| | |
+|Double Submit Cookies| |x| |x| |
+|| | |x|x| |
 
 Using server store and request cookie is vulnerable because cookies are automatically included and should match server store for intended requests.
