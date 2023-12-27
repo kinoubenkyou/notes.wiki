@@ -24,30 +24,3 @@ There several places for the token:
 | | |x|x| | | |
 
 Using server store and request cookie is vulnerable because cookies are automatically included and should match server store for intended requests.
-
-
----
-
-
-In Synchronizer Token Pattern approach:
-
-1. client start session and send request
-1. server generate, store and send token to client in non-cookie part of response
-1. client get and send token to server in non-cookie part of request
-1. server get and compare token in its store and in request
-
-Double Submit Cookies:
-
-1. client start session and send request
-1. server generate and send token to client in cookies of response
-1. client get token
-
-or
-
-1. client generate token
-
-then
-
-1. client send token to server in cookies and non-cookie part of response
-1. server get and compare token in cookies and non-cookie part
-
