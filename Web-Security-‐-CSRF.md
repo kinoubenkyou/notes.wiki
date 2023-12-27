@@ -4,4 +4,4 @@ For example, the user clicks on a link on an attacker's website, which is actual
 
 To prevent the attacks, we can use Synchronizer Token Pattern or Double Submit Cookies.
 
-With Synchronizer Token Pattern, our server generates a csrf token per session and send it to the client through a response payload, .
+With Synchronizer Token Pattern, our server generates a csrf token for each session. The token is stored on the server and also sent to the client through
