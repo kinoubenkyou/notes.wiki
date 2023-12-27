@@ -4,11 +4,11 @@ For example, a user clicks a button on an attacker's website, which submits a fo
 
 To prevent this, we need a token to verify the request and there are different approaches for this.
 
-In Synchronizer Token Pattern approach, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be included in the request body (in `<form>` responsed from the server earlier, etc.) or request headers (Ajax, Fetch API, etc.).
+In Synchronizer Token Pattern, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be included in the request body (HTML `<form>`, etc.) or request headers (Ajax, Fetch API, etc.).
 
 The token shouldn't be in the request cookies because ???
 
-In Double Submit Cookies approach, ???
+In Double Submit Cookies, ???
 
 
 ---
