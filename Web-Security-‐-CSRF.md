@@ -4,7 +4,9 @@ For example, a user clicks a link on an attacker's website, which is actually a 
 
 To prevent this, we need a token to verify the request and there are different approaches for this.
 
-In Synchronizer Token Pattern approach, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be in the request body or request header. It shouldn't be in the request cookies as they are automatically included by browsers, even for malicious requests.
+In Synchronizer Token Pattern approach, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be included in the request body (in `<form>` responsed from the server earlier, etc.) or request headers (Ajax, Fetch API, etc.). It shouldn't be in the request cookies as they are automatically included by browsers, even for malicious requests.
+
+In Double Submit Cookies approach,
 
 
 ---
@@ -12,14 +14,14 @@ In Synchronizer Token Pattern approach, the server generates a token per session
 
 There several places for the token:
 
-|server store|request cookie|request header|request body|vulnerable|Synchronizer Token Pattern|
-|-|-|-|-|-|-|
-|x|x| | |x| |
-|x| |x| | |x|
-|x| | |x| |x|
-| |x|x| | | |
-| |x| |x| | |
-| | |x|x| | |
+|server store|request cookie|request header|request body|vulnerable|Synchronizer Token Pattern|Double Submit Cookies|
+|-|-|-|-|-|-|-|
+|x|x| | |x| | |
+|x| |x| | |x| |
+|x| | |x| |x| |
+| |x|x| | | |x|
+| |x| |x| | |x|
+| | |x|x| | | |
 
 Using server store and request cookie is vulnerable because cookies are automatically included and should match server store for intended requests.
 
