@@ -1,12 +1,14 @@
 Cross-site request forgery (CSRF or XSRF) is the type of attacks where an user executes unwanted actions on web applications.
 
-For example, a user clicks a link on an attacker's website, which is actually a malicious POST request to our website. If our website uses cookie-based authentication, the malicious request will be authenticated as browsers automatically include all cookies of the request's domain. Another case is where authentication isn't required, such as sending from a protected network.
+For example, a user clicks a button on an attacker's website, which submits a form with malicious POST request to our website. If our website uses cookie-based authentication, the malicious request will be authenticated as browsers automatically include all cookies of the request's domain. This can also happen where authentication isn't required, such as sending from a protected network.
 
 To prevent this, we need a token to verify the request and there are different approaches for this.
 
-In Synchronizer Token Pattern approach, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be included in the request body (in `<form>` responsed from the server earlier, etc.) or request headers (Ajax, Fetch API, etc.). It shouldn't be in the request cookies as they are automatically included by browsers, even for malicious requests.
+In Synchronizer Token Pattern approach, the server generates a token per session, stores it in the server's data store and also sends to the client. When the client sends an user-intended POST request, the token should be included in the request body (in `<form>` responsed from the server earlier, etc.) or request headers (Ajax, Fetch API, etc.).
 
-In Double Submit Cookies approach,
+The token shouldn't be in the request cookies because ???
+
+In Double Submit Cookies approach, ???
 
 
 ---
