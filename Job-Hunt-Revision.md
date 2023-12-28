@@ -3,7 +3,7 @@
 - ~SQL index~
 - ~Django ORM N+1~
 - ~Django middlewares~
-- CSRF
+- ~CSRF~
 - CORS
 - SQL injection
 - XSS
