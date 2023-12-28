@@ -50,7 +50,7 @@ then
 |Double Submit Cookies| |x| |x| |
 || | |x|x| |]
 
-In both approaches, the token has to be included in the request body or the request headers to prove that the POST request because attackers cannot do this with their `<form>`. They cannot access the server or our domain's cookies from their domain on the client, so they don't know the token. Request headers also cannot be set through `<form>`.
+In both approaches, the token has to be included in the request body or the headers to prove that the request is intended by the user, because attackers cannot do this with their `<form>`. They cannot access the server or our domain's cookies from their domain on the client, so they don't know the token. Request headers also cannot be set through `<form>`.
 
 Synchronizer Token Pattern stores the token on the server while Double Submit Cookies stores it on the client's cookies. The later doesn't cost the server storage but the cookies might be set by attackers through other vulnerabilities, such as Exploiting Subdomains or Man-in-the-middle HTTP Connection.
 
