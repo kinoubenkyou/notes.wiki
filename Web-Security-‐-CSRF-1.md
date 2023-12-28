@@ -6,21 +6,42 @@ To prevent this, we can use Synchronizer Token Pattern or Double Submit Cookies 
 
 In Synchronizer Token Pattern:
 
-1. The server generates a token for each session and stores it
+1. The client starts a session
+1. The server generates and stores a token
 
-either
+then either
 
-1. The client requests a `<form>` and the server responses one with an `<input>` (preferably hidden) containing the token
-1. The client submit the form as POST request with body still containing the token
+3. The client requests a `<form>` and the server responses one with an `<input>` (preferably hidden) containing the token
+4. The client submit the form as POST request with the body still containing the token
 
 or
 
-1. The client requests and the server responses the token
-1. The client builds a POST request with a header containing the token and sends to the server
+3. The client requests and the server responses the token
+4. The client builds a POST request with a header containing the token and sends to the server
 
 then
 
-1. Server verify the token from the request with the one in its data store
+5. Server verify the token from the request with the one in its data store
+
+In Double Submit Cookies:
+
+1. The client starts a session with a request
+2. The server generates a token and include it in response cookies
+
+then either
+
+3. The client requests a `<form>` and the server responses one with an `<input>` (preferably hidden) containing the token
+4. The client submit the form as POST request with both the body and the cookies containing the token
+
+or
+
+3. The client builds a POST request with a header copying the token from the cookies and sends to the server
+
+then
+
+5. Server verify the token from the request cookies with the one in the body or the headers
+
+In both approaches, the token has to be included in the request body or the request headers to prove that the POST request because attackers cannot do this with their `<form>`. They cannot access the server or our domain's cookies from their domain on the client, so they don't know the token. Request headers also cannot be set through `<form>`.
 
 ||server store|request cookie|request header|request body|vulnerable|
 |-|-|-|-|-|-|
@@ -30,5 +51,3 @@ then
 |Double Submit Cookies| |x|x| | |
 |Double Submit Cookies| |x| |x| |
 || | |x|x| |]
-
-???
