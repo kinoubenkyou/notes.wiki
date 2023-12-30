@@ -1,6 +1,6 @@
 Cross-site request forgery (CSRF or XSRF) is the type of attacks where users execute unwanted actions on web applications.
 
-For example, a user clicks on a disguised button on an attacker's website, which submits a malicious `<form>`, such as changing password, to another website.
+For example, a user clicks a disguised button on an attacker's website, which submits a malicious `<form>`, such as changing password, to another website.
 
 To prevent this, a token is generated for each session and stored in the server (Synchronizer Token Pattern approach) or in the client's cookies (Double Submit Cookies approach). The token is included in request bodies (as `<form>`'s `<input>`) or headers (by Ajax, Fetch API) so the server can verify it with the stored one.
 
