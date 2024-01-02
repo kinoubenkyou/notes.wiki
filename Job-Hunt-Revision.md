@@ -4,6 +4,6 @@
 - ~Django ORM N+1~
 - ~Django middlewares~
 - ~CSRF~
-- CORS
+- ~CORS~
 - SQL injection
 - XSS
