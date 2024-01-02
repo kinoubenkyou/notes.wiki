@@ -5,7 +5,7 @@ For example, a script loaded from `https://frontend.example.com` needs to sends 
 In each process, the browser checks if the request is simple or not. A simple request is similar to requests started by HTML `<a>` or `<form>`:
 
 - `GET` or `POST` method
-- `Content-Type` header with `application/x-www-form-urlencoded`, `multipart/form-data` or `text/plain`
+- `Content-Type` header with `application/x-www-form-urlencoded`, `multipart/form-data` or `text/plain` as value
 
 If the request is simple, the browser proceeds to send the request. If it isn't, the browser sends a preflight OPTION request to the server with headers:
 
