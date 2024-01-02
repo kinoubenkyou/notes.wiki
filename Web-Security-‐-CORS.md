@@ -5,6 +5,4 @@ For example, a script loaded from `https://frontend.example.com` needs to sends 
 - `GET`, `HEAD` or `POST` method
 - `Content-Type` header with `application/x-www-form-urlencoded`, `multipart/form-data` or `text/plain`
 
-If the request is simple, the browser sends the origin request
-
-If the request is not simple, the browser sends a preflight request to the server with `Origin`, `
+If the request is simple, the browser proceeds to send the request. If it isn't, the browser sends a preflight request to the server ???
