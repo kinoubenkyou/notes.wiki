@@ -1,4 +1,4 @@
-SQL Injection is the type of attacks where SQL string is concatenated with users' input.
+SQL Injection is the type of attacks where SQL queries are modified through user inputs to become malicious.
 
 For example, the server create an SQL string with:
 
