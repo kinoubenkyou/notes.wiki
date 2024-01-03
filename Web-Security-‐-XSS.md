@@ -1,0 +1,1 @@
+Cross-site Scripting (XSS) is the type of attacks where malicious scripts are sent unintentionally by users to servers as inputs, and then later ran by clients.
