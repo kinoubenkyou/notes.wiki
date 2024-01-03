@@ -5,5 +5,5 @@
 - ~Django middlewares~
 - ~CSRF~
 - ~CORS~
-- SQL injection
+- ~SQL injection~
 - XSS
