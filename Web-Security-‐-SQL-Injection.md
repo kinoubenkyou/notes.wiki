@@ -18,4 +18,4 @@ To prevent this, query should be made through Stored Procedures or Prepared Stat
 
 Stored Procedures are predefined SQL statements at databases, while Prepared Statements are interfaces that are called with statements and parameters separatedly at servers.
 
-Popular web frameworks include Object Relational Mapper (ORM) which maps databases' data with servers' model objects.
+Web frameworks usually include an Object Relational Mapper (ORM), which maps databases' data with servers' model objects, and are implemented already with security measures.
