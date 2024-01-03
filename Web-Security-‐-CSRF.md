@@ -1,4 +1,4 @@
-Cross-site request forgery (CSRF or XSRF) is the type of attacks where users unintentionally send requests to servers.
+Cross-site request forgery (CSRF or XSRF) is the type of attacks where users unintentionally send malicious requests to servers.
 
 For example, a user clicks a disguised button on an attacker's website, which submits a malicious `<form>`, such as changing password, to another website.
 
