@@ -1,3 +1,3 @@
-Cross-site Scripting (XSS) is the type of attacks where malicious scripts are sent unintentionally by users to servers as inputs, and then later automatically ran by clients after responsed from the servers.
+Cross-site Scripting (XSS) is the type of attacks where malicious scripts are sent unintentionally by users as inputs to servers. Later the script are received and automatically ran at clients.
 
 For example, ???
