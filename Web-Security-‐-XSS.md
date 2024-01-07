@@ -19,4 +19,4 @@ And HTML element attributes should escape:
 - `"` as `&quot;`
 - `'` as `&#x27;`
 
-Web frameworks usually
+Web frameworks usually has a template engine, which automatically escape special characters before including them into HTML.
