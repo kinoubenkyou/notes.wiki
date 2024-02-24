@@ -16,7 +16,7 @@ As a class, a middleware initializes with a single callable argument, which is a
 
 ```python
 class Middleware:
-    def __init__(get_response):
+    def __init__(self, get_response):
         self.get_response = get_response
 
     def __call__(self, request):
