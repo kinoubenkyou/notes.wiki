@@ -1,3 +1,3 @@
-Candidate topic
+Candidate topics
 
 - Database normalization
