@@ -1,3 +1,3 @@
 Candidate topics
 
-- Database normalization
+- SQL - Normalization
