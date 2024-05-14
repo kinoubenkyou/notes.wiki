@@ -1,1 +1,3 @@
-Welcome to the konbinein wiki!
+Candidate topic
+
+- Database normalization
