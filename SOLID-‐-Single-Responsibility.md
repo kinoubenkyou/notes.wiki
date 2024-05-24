@@ -5,18 +5,18 @@ For example, we have `Rectangle` and `output()` in it to print out the area. If 
 Incorrect:
 ```python
 class Rectangle:
-    def render(self):
+    def output(self):
         print(self.area)
 
-Rectangle().render()
+Rectangle().output()
 ```
 
 Correct:
 ```python
-class Renderer:
+class Outputter:
     @staticmethod
-    def render(object_):
+    def output(object_):
         print(object_.area)
 
-Renderer.render(Rectangle())
+Outputter.output(Rectangle())
 ```
