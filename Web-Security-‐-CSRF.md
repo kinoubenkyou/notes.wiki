@@ -6,7 +6,8 @@ To prevent this, a token is generated and stored in the server (Synchronizer Tok
 
 ||server data store|request cookie|request header|request body|vulnerable|
 |-|-|-|-|-|-|
-||x|x| | |x|
+||x|x|||x|
+||||x|x|x|
 |Synchronizer Token Pattern|x| |x| | |
 |Synchronizer Token Pattern|x| | |x| |
 |Double Submit Cookies| |x|x| | |
