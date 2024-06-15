@@ -6,11 +6,11 @@ To prevent this, a token is generated and stored in the server (Synchronizer Tok
 
 ||server data store|request cookie|request header|request body|vulnerable|
 |-|-|-|-|-|-|
-||x|x|||x|
-||||x|x|x|
-|Synchronizer Token Pattern|x| |x| | |
-|Synchronizer Token Pattern|x| | |x| |
-|Double Submit Cookies| |x|x| | |
-|Double Submit Cookies| |x| |x| |
+|Synchronizer Token|x| |x| |
+|Synchronizer Token|x| | |x|
+|Double Submit Cookies| |x|x| |
+|Double Submit Cookies| |x| |x|
+|vulnerable approach|x|x| | |
+|vulnerable approach| | |x|x|
 
 Storing the token in cookies helps reduce cost for the server, but attackers might be able to set the cookies through other vulnerabilities, such as Exploiting Subdomains or Man-in-the-middle HTTP Connection.
