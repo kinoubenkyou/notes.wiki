@@ -4,8 +4,8 @@ For example, a user clicks a disguised button on an attacker's website, which su
 
 To prevent this, a token is generated and stored in the server (Synchronizer Token approach) or in the client's cookies (Double Submit Cookies approach). The token is included in request bodies (as `<form>`'s `<input>`) or headers (by Ajax, Fetch API) so the server can verify it with the stored one.
 
-||server data store|request cookie|request header|request body|vulnerable|
-|-|-|-|-|-|-|
+||server data store|request cookie|request header|request body|
+|-|-|-|-|-|
 |Synchronizer Token|x| |x| |
 |Synchronizer Token|x| | |x|
 |Double Submit Cookies| |x|x| |
