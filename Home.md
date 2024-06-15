@@ -1,4 +1,4 @@
-Candidate topics
+TODO
 
 - SQL - Normalization
 - SQL - Lock
