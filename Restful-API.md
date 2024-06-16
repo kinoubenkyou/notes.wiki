@@ -1,0 +1,26 @@
+REST (Representational State Transfer) is an architectural style for APIs, which usually applied through HTTP protocol. Some principles of REST include:
+
+- Statelessness: requests are independant from each others
+- Cacheability: response has information for caching itself through headers
+- Uniform interface:
+  - resource identifier (request URLs)
+  - resource representation (request and response bodies)
+  - operation for resources (request methods):
+    - GET (read multiple/one resource)
+    - POST (create)
+    - PUT (update with a full representation)
+    - PATCH (update with a partial representation)
+    - DELETE (delete) 
+  - outcome (response status codes):
+    - 2xx (success):
+      - 200 OK (response with body)
+      - 201 Created (create)
+      - 204 No Content (response without body)
+    - 3xx (redirection)
+    - 4xx (client error)
+      - 400 Bad Request (invalid user inputs)
+      - 401 Unauthorized
+      - 403 Forbidden
+      - 404 Not Found (no resource by URL)
+    - 5xx (server error)
+      - 500 Internal Server Error (for serv
