@@ -10,7 +10,7 @@ REST (Representational State Transfer) is an architectural style for APIs, which
     - POST (create)
     - PUT (update with a full representation)
     - PATCH (update with a partial representation)
-    - DELETE (delete) 
+    - DELETE (delete)
   - response status codes (outcome):
     - 2xx (success):
       - 200 OK (non-create response with body)
@@ -24,6 +24,7 @@ REST (Representational State Transfer) is an architectural style for APIs, which
       - 403 Forbidden (authenticated but not permitted)
       - 404 Not Found (no resource by URL)
       - 405 Method Not Allowed
+      - 414 URI too long
       - 415 Unsupported Media Type
     - 5xx (server error)
       - 500 Internal Server Error
