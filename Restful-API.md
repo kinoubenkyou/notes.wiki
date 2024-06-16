@@ -5,7 +5,7 @@ REST (Representational State Transfer) is an architectural style for APIs, which
 - Uniform interface:
   - request URLs (resource identifier)
   - request and response bodies (resource representation)
-  - request methods (operation for resources):
+  - request methods (operation on resources):
     - GET (read multiple/one resource)
     - POST (create)
     - PUT (update with a full representation)
