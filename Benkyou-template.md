@@ -5,12 +5,11 @@
   - actions: create, read, update, delete for models (with validation, filter, paging)
   - testing (functional or unit)
   - authentication
-  - multi-tenancy
+  - authorization (multi-tenancy)
   - file upload
-  - background jobs
   - api schema
-- features using:
   - in-memory data store
+  - background jobs
   - no-sql database
   - websocket
   - message queue
