@@ -13,14 +13,18 @@ REST (Representational State Transfer) is an architectural style for APIs, which
     - DELETE (delete) 
   - outcome (response status codes):
     - 2xx (success):
-      - 200 OK (response with body)
+      - 200 OK (non-create response with body)
       - 201 Created (create)
-      - 204 No Content (response without body)
+      - 204 No Content (non-create response without body)
     - 3xx (redirection)
+      - 301 Moved Permenantly (redirect)
     - 4xx (client error)
       - 400 Bad Request (invalid user inputs)
-      - 401 Unauthorized
-      - 403 Forbidden
+      - 401 Unauthorized (not authenticated)
+      - 403 Forbidden (authenticated but not permitted)
       - 404 Not Found (no resource by URL)
+      - 405 Method Not Allowed
+      - 414 URI Too Long
+      - 415 Unsupported Media Type
     - 5xx (server error)
-      - 500 Internal Server Error (for serv
+      - 500 Internal Server Error
