@@ -8,8 +8,8 @@ REST (Representational State Transfer) is an architectural style for APIs, which
   - request methods (operation on resources):
     - GET (read multiple/one resource)
     - POST (create)
-    - PUT (update with a full representation)
-    - PATCH (update with a partial representation)
+    - PUT (update with a full record)
+    - PATCH (update with a partial record)
     - DELETE (delete)
   - response status codes (outcome):
     - 2xx (success):
