@@ -1,13 +1,18 @@
-- goal: learn different languages, frameworks and libraries through saas
-- languages: python, ruby, javascript, go, c#, java
+- goal: learn different languages, frameworks and libraries
+- data:
+  - user
+  - organization
 - features:
-  - models: organization, user (with constraint, index)
-  - actions: create, read, update, delete for models (with validation, filter, paging)
+  - create data (validation)
+  - read data
+  - read multiple data (filtering, pagination)
+  - update data (validation)
+  - delete data
   - testing (functional or unit)
   - authentication
   - authorization (multi-tenancy)
-  - file upload
   - api schema
+- tools:
   - in-memory data store
   - background jobs
   - no-sql database
