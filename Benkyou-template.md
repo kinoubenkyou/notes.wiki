@@ -12,9 +12,11 @@
   - authentication
   - authorization (multi-tenancy)
   - api schema
-- tools:
-  - in-memory data store
-  - background jobs
-  - no-sql database
+- techs:
+  - key-value database (Redis)
+  - document database (MongoDB)
+  - message broker (Kafka)
+  - search engine (Elasticsearch)
+  - web server (Nginx)
+  - scheduled job
   - websocket
-  - message queue
