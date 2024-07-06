@@ -10,7 +10,7 @@
   - delete data
   - testing (functional or unit)
   - authentication
-  - authorization (multi-tenancy)
+  - authorization
   - api schema
 - techs:
   - key-value database (Redis)
