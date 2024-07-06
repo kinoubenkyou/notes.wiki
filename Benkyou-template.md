@@ -2,6 +2,7 @@
 - data:
   - user
   - organization
+  - staff
 - features:
   - create data (validation)
   - read data
