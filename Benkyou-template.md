@@ -6,7 +6,7 @@
 - features:
   - create data (validation)
   - read data
-  - read multiple data (filtering, pagination)
+  - read multiple data (filtering, sorting, pagination)
   - update data (validation)
   - delete data
   - testing (functional or unit)
