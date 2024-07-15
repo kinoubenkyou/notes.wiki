@@ -3,15 +3,15 @@ REST (Representational State Transfer) is an architectural style for APIs, which
 - Statelessness: between request-response cycles, connection is not kept 
 - Cacheability: response has information for caching itself through response headers
 - Uniform interface:
-  - request URLs (resource identifier)
-  - request and response bodies (resource representation)
-  - request methods (operation on resources):
+  - request URL (resource identifier)
+  - request and response body (resource representation)
+  - request method (operation on resource):
     - GET (read multiple/one resource)
     - POST (create)
-    - PUT (update with a full record)
-    - PATCH (update with a partial record)
+    - PUT (update with a full representation)
+    - PATCH (update with a partial representation)
     - DELETE (delete)
-  - response status codes (outcome):
+  - response status code (operation outcome):
     - 2xx (success):
       - 200 OK (non-create response with body)
       - 201 Created (create)
