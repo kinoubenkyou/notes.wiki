@@ -12,12 +12,12 @@
   - testing (functional or unit)
   - authentication
   - authorization
+  - email verification (message broker - Kafka)
+  - settings (document database - MongoDB)
+  - site search (search engine - Elasticsearch)
+  - real-time notification
+  - api
   - api schema
 - techs:
   - key-value database (Redis)
-  - document database (MongoDB)
-  - message broker (Kafka)
-  - search engine (Elasticsearch)
   - web server (Nginx)
-  - scheduled job
-  - websocket
