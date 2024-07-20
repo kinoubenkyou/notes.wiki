@@ -18,5 +18,4 @@
   - real-time notification
   - api
   - api schema
-- techs:
   - web server (Nginx)
