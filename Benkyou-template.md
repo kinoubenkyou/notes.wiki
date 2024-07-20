@@ -16,6 +16,5 @@
   - settings (document database - MongoDB)
   - site search (search engine - Elasticsearch)
   - real-time notification
-  - api
-  - api schema
+  - front-end facing api
   - web server (Nginx)
