@@ -15,7 +15,7 @@
   - authorization
   - email verification (message broker - Kafka)
   - settings (document database - MongoDB)
-  - site search (search engine - Elasticsearch)
   - real-time notification
+  - site search (search engine - Elasticsearch)
   - front-end facing api
   - web server (Nginx)
