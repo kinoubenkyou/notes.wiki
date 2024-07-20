@@ -10,7 +10,7 @@
   - update data (validation)
   - delete data
   - testing (functional or unit)
-  - authentication
+  - authentication (key-value database - Redis)
   - authorization
   - email verification (message broker - Kafka)
   - settings (document database - MongoDB)
@@ -19,5 +19,4 @@
   - api
   - api schema
 - techs:
-  - key-value database (Redis)
   - web server (Nginx)
