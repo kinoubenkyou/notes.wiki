@@ -1,14 +1,15 @@
 - goal: learn different languages, frameworks and libraries
 - data:
-  - user
+  - user:
   - organization
   - staff
 - features:
-  - create data (validation)
-  - read data
-  - read multiple data (filtering, sorting, pagination)
-  - update data (validation)
-  - delete data
+  - data CRUD:
+    - create data (validation)
+    - read multiple data (filtering, sorting, pagination)
+    - read data
+    - update data (validation)
+    - delete data
   - testing (functional or unit)
   - authentication (key-value database - Redis)
   - authorization
