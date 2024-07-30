@@ -26,7 +26,6 @@ REST (Representational State Transfer) is an architectural style for APIs, which
       - 403 Forbidden (authenticated but not permitted)
       - 404 Not Found (no resource at resource identifier)
       - 405 Method Not Allowed
-      - 414 URI Too Long
       - 415 Unsupported Media Type
     - 5xx (server error)
       - 500 Internal Server Error
