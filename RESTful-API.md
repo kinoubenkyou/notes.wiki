@@ -1,7 +1,9 @@
 REST (Representational State Transfer) is an architectural style for APIs, which usually applied through HTTP protocol. Some principles of REST include:
 
-- Statelessness: between request-response cycles, connection is not kept 
+- Client-server architecture: client and server are separated
+- Statelessness: between request-response cycles, connection isn't kept 
 - Cacheability: response has information for caching itself through response headers
+- Layered system: request doesn't need to specify the server layer
 - Uniform interface:
   - request URL (resource identifier)
   - request and response body (resource representation)
