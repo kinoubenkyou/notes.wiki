@@ -1,0 +1,1 @@
+Pagination can be implemented with `OFFSET @page_number LIMIT @page_size`.
