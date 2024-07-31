@@ -2,7 +2,7 @@ TODO
 
 - SQL - Normalization
 - SQL - Lock
-- SQL - Next page
+- SQL - Next Page
 - Testing - Functional
 - Testing - Unit
 - Testing - Mock
