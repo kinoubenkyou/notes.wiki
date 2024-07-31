@@ -10,13 +10,13 @@ For example, we have an index on `(a, b, c)` and a query condition `WHERE a = 1 
 1. reduce scan based on a and b constraints
 2. then scan each entry in index for c constraint
 
-B-tree index also helps queries with ordering. For example, index on `(a, b, c)` helps ordering starts with:
+B-tree index also helps queries with ordering. For example, index on `(a, b)` helps ordering starts with:
 
 - `ORDER BY a`
 - `ORDER BY a, b`
-- `ORDER BY a, b, c`
+- `WHERE a = @a ORDER BY b`
 - `ORDER BY a DESC`
 - `ORDER BY a DESC, b DESC`
-- `ORDER BY a DESC, b DESC, c DESC`
+- `WHERE a = @a ORDER BY b DESC`
 
-To know which columns to index, we shouldn't do premature optimization. Instead we should check production's statistic on which queries need to improve. Index on foreign keys usually helps where we query from joined tables.
+To know which columns to index, we should check production's statistic on which queries need to improve. Index on foreign keys usually helps where we query from joined tables.
