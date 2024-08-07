@@ -1,6 +1,6 @@
 - goal: learn different languages, frameworks and libraries
 - data:
-  - user:
+  - user
   - organization
   - staff
 - features:
