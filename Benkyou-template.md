@@ -7,20 +7,30 @@
   - verify email
   - change password
   - forget password
-  - invite to organization
-  - accept invitation
-  - decline invitation
-  - organization:
-  - request to join organization
-  - accept request
-  - decline request
-  - user setting:
-    - create with validation
-    - list
+  - user staff:
+    - create (validation)
+    - list:
       - filter
       - sort
       - paginate
-    - update with validation
+    - delete
+    - accept
+    - decline
+    - cancel
+  - organization staff:
+    - create (validation)
+    - list:
+      - filter
+      - sort
+      - paginate
+    - delete
+    - accept
+    - decline
+    - cancel
+  - user setting:
+    - create (validation)
+    - read
+    - update (validation)
     - delete
     - use
     - import
@@ -29,7 +39,7 @@
 
 - each feature:
   - model
-  - controller
+  - controller (authorization)
   - view
   - functional test
   - unit test
