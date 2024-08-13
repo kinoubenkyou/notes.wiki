@@ -13,7 +13,7 @@
   - testing (functional or unit)
   - authentication (key-value database - Redis)
   - authorization
-  - email verification (message broker - Kafka)
+  - email verification (message queue - Kafka)
   - settings (document database - MongoDB)
   - real-time notification
   - site search (search engine - Elasticsearch)
