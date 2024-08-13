@@ -1,33 +1,31 @@
 - goal: learn different languages, frameworks and libraries
 
-- data:
-  - user
-  - organization
-  - staff
-
-- aspects:
-  - data CRUD (relational database):
-    - create data (validation)
-    - read multiple data (filtering, sorting, pagination)
-    - read data
-    - update data (validation)
-    - delete data
-  - testing (functional or unit)
-  - authentication (key-value database)
-  - authorization
-  - email verification (queue system)
-  - settings (document database)
-  - real-time notification (websocket)
-  - site search (search engine)
-  - front-end facing api
-
-- features:
+- feature:
   - register
   - sign in
   - sign out
-  - invite
+  - verify email
+  - change password
+  - forget password
+  - invite to organization
   - accept invitation
   - decline invitation
+  - organization:
+  - request to join organization
+  - accept request
+  - decline request
+  - user setting:
+    - create with validation
+    - list
+      - filter
+      - sort
+      - paginate
+    - update with validation
+    - delete
+    - use
+    - import
+  - real-time notification
+  - site search
 
 - each feature:
   - model
@@ -35,4 +33,13 @@
   - view
   - functional test
   - unit test
+  - api
   - api schema
+
+- tool:
+  - relational database (model)
+  - key-value database (sign in, sign out)
+  - queue system (verify email, import)
+  - document database (user setting)
+  - websocket (real-time notification)
+  - search engine (site search)
