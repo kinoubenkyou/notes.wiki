@@ -27,12 +27,14 @@
     - list
     - delete
     - accept
+    - import
 
   - organization/staffs
     - create
     - list
     - delete
     - accept
+    - import
 
   - user/setting
     - read
