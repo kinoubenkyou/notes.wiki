@@ -1,36 +1,50 @@
 - goal: learn different languages, frameworks and libraries
 
 - feature:
+
   - users
     - create
     - reset password
+
   - session
     - create
     - delete
     - switch organization
+
   - user
     - read
     - update
     - delete
     - verify email
     - change password
+
   - organization
     - read
     - update
+
   - user/staffs
     - create
     - list
     - delete
     - accept
+
   - organization/staffs
     - create
     - list
     - delete
     - accept
 
+  - user/setting
+    - read
+    - update
+
+  - organization/setting
+    - read
+    - update
+
 - each feature:
   - model
-  - controller (with validation, authorization)
+  - controller (with validation, authorization, cache)
   - view
   - functional test
   - unit test
@@ -38,8 +52,8 @@
   - api schema
 
 - tool:
-  - relational database
-  - key-value database
+  - relational database (models)
+  - key-value database (session)
   - message queue
-  - document database
+  - document database (setting)
   - search engine
