@@ -1,6 +1,6 @@
 - goal: learn different languages, frameworks and libraries
 
-- feature:
+- deliverables:
 
   - users
     - create
@@ -42,7 +42,7 @@
     - read
     - update
 
-- each feature:
+- each deliverable:
   - model
   - controller (with validation, authorization, cache)
   - view
