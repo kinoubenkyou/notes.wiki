@@ -1,25 +1,28 @@
 - goal: learn different languages, frameworks and libraries
 
 - feature:
-  - user
+  - users
     - create
+    - reset password
+  - session
+    - create
+    - delete
+    - switch organization
+  - user
     - read
     - update
     - delete
-    - sign in
-    - sign out
     - verify email
     - change password
-    - reset password
   - organization
     - read
     - update
-  - user/staff
+  - user/staffs
     - create
     - list
     - delete
     - accept
-  - organization/staff
+  - organization/staffs
     - create
     - list
     - delete
