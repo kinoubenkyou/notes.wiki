@@ -1,45 +1,33 @@
 - goal: learn different languages, frameworks and libraries
 
 - feature:
-  - register
-  - sign in
-  - sign out
-  - verify email
-  - change password
-  - forget password
-  - user staff:
-    - create (validation)
-    - list:
-      - filter
-      - sort
-      - paginate
-    - delete
-    - accept
-    - decline
-    - cancel
-  - organization staff:
-    - create (validation)
-    - list:
-      - filter
-      - sort
-      - paginate
-    - delete
-    - accept
-    - decline
-    - cancel
-  - user setting:
-    - create (validation)
+  - user
+    - create
     - read
-    - update (validation)
+    - update
     - delete
-    - use
-    - import
-  - real-time notification
-  - site search
+    - sign in
+    - sign out
+    - verify email
+    - change password
+    - reset password
+  - organization
+    - read
+    - update
+  - user/staff
+    - create
+    - list
+    - delete
+    - accept
+  - organization/staff
+    - create
+    - list
+    - delete
+    - accept
 
 - each feature:
   - model
-  - controller (authorization)
+  - controller (with validation, authorization)
   - view
   - functional test
   - unit test
@@ -47,9 +35,8 @@
   - api schema
 
 - tool:
-  - relational database (model)
-  - key-value database (sign in, sign out)
-  - queue system (verify email, import)
-  - document database (user setting)
-  - websocket (real-time notification)
-  - search engine (site search)
+  - relational database
+  - key-value database
+  - message queue
+  - document database
+  - search engine
