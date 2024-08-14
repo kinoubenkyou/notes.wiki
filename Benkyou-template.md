@@ -56,6 +56,6 @@
 - tool:
   - relational database (models)
   - key-value database (session)
-  - message queue
+  - message queue (io tasks)
   - document database (setting)
   - search engine
