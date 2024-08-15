@@ -39,10 +39,12 @@
   - user/setting
     - read
     - update
+    - use
 
   - organization/setting
     - read
     - update
+    - use
 
 - each deliverable:
   - model
