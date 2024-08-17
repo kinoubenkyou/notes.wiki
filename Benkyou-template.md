@@ -1,51 +1,41 @@
 - goal: learn different languages, frameworks and libraries
-
 - deliverables:
-
   - users
     - create
     - reset password
-
-  - session
-    - create
-    - delete
+  - sessions
+    - sign in
+    - sign out
     - switch organization
-
-  - user
+  - current user
     - read
     - update
     - delete
     - verify email
     - change password
-
-  - organization
+  - current organization
     - read
     - update
-
-  - user/staffs
+  - current user's staffs
     - create
     - list
     - delete
     - accept
     - import
-
-  - organization/staffs
+  - current organization's staffs
     - create
     - list
     - delete
     - accept
     - import
-
-  - user/setting
+  - current user's setting
     - read
     - update
     - use
-
-  - organization/setting
+  - current organization's setting
     - read
     - update
     - use
-
 - each deliverable:
   - model
   - controller (with validation, authorization, cache)
@@ -54,7 +44,6 @@
   - unit test
   - api
   - api schema
-
 - tool:
   - relational database (models)
   - key-value database (session)
