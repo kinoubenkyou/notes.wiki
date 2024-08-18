@@ -11,37 +11,37 @@
     - sign out
     - switch organization
 
-  - current user
+  - user
     - read
     - update
     - delete
     - verify email
     - change password
 
-  - current organization
+  - organization
     - read
     - update
 
-  - current user's staffs
+  - user's staffs
     - create
     - list
     - delete
     - accept
     - import
 
-  - current organization's staffs
+  - organization's staffs
     - create
     - list
     - delete
     - accept
     - import
 
-  - current user's setting
+  - user's setting
     - read
     - update
     - use
 
-  - current organization's setting
+  - organization's setting
     - read
     - update
     - use
