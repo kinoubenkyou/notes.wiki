@@ -2,20 +2,16 @@
 
 - deliverables:
 
-  - users
-    - create
-    - reset password
-
-  - sessions
-    - sign in
-    - sign out
-    - switch organization
-
   - user
+    - create
     - read
     - update
     - delete
+    - sign in
+    - sign out
+    - switch organization
     - verify email
+    - reset password
     - change password
 
   - organization
