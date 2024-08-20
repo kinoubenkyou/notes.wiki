@@ -36,7 +36,7 @@
     - accept
     - import
 
-  - notifications
+  - user's notifications
     - create
     - read
     - delete
