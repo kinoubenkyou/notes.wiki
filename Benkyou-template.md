@@ -2,17 +2,21 @@
 
 - deliverables:
 
+  - homepage
+
   - user
-    - create
+    - create -> create done
     - read
-    - update
-    - delete
-    - sign in
-    - sign out
-    - switch organization
-    - verify email
-    - reset password
-    - change password
+    - update -> read
+    - delete -> delete done
+    - sign in -> homepage
+    - sign out -> sign out done
+    - switch organization -> homepage
+    - verify email -> read
+      - start verify email -> start verify email done
+    - reset password -> reset password done
+      - start reset password -> start reset password done
+    - change password -> change password done
 
   - organization
     - read
