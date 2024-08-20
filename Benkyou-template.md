@@ -32,15 +32,22 @@
     - accept
     - import
 
+  - notifications
+    - create
+    - read
+    - delete
+    - list
+    - affect
+
   - user's setting
     - read
     - update
-    - use
+    - affect
 
   - organization's setting
     - read
     - update
-    - use
+    - affect
 
 - each deliverable:
   - model
@@ -51,9 +58,11 @@
   - api
   - api schema
 
-- tool:
-  - relational database (models)
+- topic:
+  - relational database (other models)
   - key-value database (session)
-  - message queue
+  - message broker (verify email, import)
+  - storage (import)
+  - real-time data (notifications)
   - document database (setting)
   - search engine
