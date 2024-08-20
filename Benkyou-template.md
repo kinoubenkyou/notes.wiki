@@ -60,7 +60,7 @@
 
 - topic:
   - relational database (other models)
-  - key-value database (session)
+  - key-value database (sign in, sign out, switch organization)
   - message broker (verify email, import)
   - storage (import)
   - real-time data (notifications)
