@@ -20,7 +20,7 @@
 
   - organization
     - read
-    - update
+    - update -> read
 
   - user's staffs
     - create
