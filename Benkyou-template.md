@@ -12,7 +12,9 @@
     - sign in -> homepage
     - sign out -> sign out done
     - switch organization -> homepage
-    - verify email -> read
+    - verify email
+      - -> read
+      - -> expired_email_verification
       - start verify email -> start verify email done
     - reset password -> reset password done
       - start reset password -> start reset password done
