@@ -15,9 +15,9 @@
     - verify email
       - -> read
       - -> expired_email_verification
-      - start verify email -> start verify email done
+    - start verify email -> start verify email done
     - reset password -> reset password done
-      - start reset password -> start reset password done
+    - start reset password -> start reset password done
     - change password -> change password done
 
   - organization
