@@ -2,16 +2,14 @@
 
 - deliverables:
 
-  - homepage
-
   - user
     - create -> create done
     - read
     - update -> read
     - delete -> delete done
-    - sign in -> homepage
+    - sign in -> read
     - sign out -> sign out done
-    - switch organization -> homepage
+    - switch organization -> read organization
     - verify email
       - -> read
       - -> expired_email_verification
