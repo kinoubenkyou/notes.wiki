@@ -54,8 +54,10 @@
       - list
 
   - chat
+    - ...
 
   - search
+    - ...
 
 - each deliverable:
   - model
