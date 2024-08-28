@@ -22,31 +22,45 @@
     - read
     - update -> read
     - activity
-      - create -> read
-      - read
+      - create -> list
+      - list
 
-  - user's staffs
-    - create -> read
-    - read
-    - delete -> read
-    - accept -> read
-    - deny -> read
-    - import -> read
+  - user's staff invitations
+    - list
+    - accept -> list
+    - deny -> list
 
-  - organization's staffs
-    - create -> read
-    - read
-    - delete -> read
-    - accept -> read
-    - deny -> read
-    - import -> read
+  - user's staff requests
+    - create -> list
+    - list
+    - delete -> list
+    - import -> list
 
-  - notifications
+  - organization's staff invitations
+    - create -> list
+    - list
+    - delete -> list
+    - activity
+      - create -> list
+      - list
+    - import -> list
+
+  - organization's staff requests
+    - list
+    - accept -> list
+    - deny -> list
+    - activity
+      - create -> list
+      - list
+
+  - chat
+
+  - search
 
 - each deliverable:
   - model
   - controller (with authorization, cache)
-    - read (with filter, sort, pagination)
+    - list (with filter, sort, pagination)
     - create/update (with validation)
   - view
   - functional test
@@ -60,7 +74,7 @@
   - task queue (verify email, reset password, import)
   - document database (activity)
   - storage (import)
-  - real-time data (notifications)
-  - search engine
+  - real-time data (chat)
+  - search engine (search)
   - web server
   - message broker
