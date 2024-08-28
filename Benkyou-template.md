@@ -24,38 +24,29 @@
 
   - user's staffs
     - create
-    - list
+    - read
     - delete
     - accept
     - import
 
   - organization's staffs
     - create
-    - list
+    - read
     - delete
     - accept
     - import
 
-  - user's notifications
+  - activity
     - create
     - read
-    - delete
-    - list
-    - affect
 
-  - user's setting
-    - read
-    - update
-    - affect
-
-  - organization's setting
-    - read
-    - update
-    - affect
+  - notifications
 
 - each deliverable:
   - model
-  - controller (with validation, authorization, cache)
+  - controller (with authorization, cache)
+    - read (with filter, sort, pagination)
+    - create/update (with validation)
   - view
   - functional test
   - unit test
@@ -64,9 +55,11 @@
 
 - topic:
   - relational database (other models)
-  - key-value database (sign in, sign out, switch organization)
-  - message broker (verify email, import)
+  - key-value database (session)
+  - task queue (verify email, reset password, import)
+  - document database (activity)
   - storage (import)
   - real-time data (notifications)
-  - document database (setting)
   - search engine
+  - web server
+  - message broker
