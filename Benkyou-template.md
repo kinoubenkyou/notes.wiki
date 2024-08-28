@@ -21,24 +21,25 @@
   - organization
     - read
     - update -> read
+    - activity
+      - create -> read
+      - read
 
   - user's staffs
-    - create
+    - create -> read
     - read
-    - delete
-    - accept
-    - import
+    - delete -> read
+    - accept -> read
+    - deny -> read
+    - import -> read
 
   - organization's staffs
-    - create
+    - create -> read
     - read
-    - delete
-    - accept
-    - import
-
-  - activity
-    - create
-    - read
+    - delete -> read
+    - accept -> read
+    - deny -> read
+    - import -> read
 
   - notifications
 
