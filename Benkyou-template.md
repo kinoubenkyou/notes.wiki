@@ -70,13 +70,15 @@
   - api
   - api schema
 
-- topic:
-  - relational database (other models)
-  - key-value database (session)
+- topics:
   - task queue (verify email, reset password, import)
-  - document database (activity)
   - storage (import)
   - real-time data (chat)
+
+- tools:
+  - relational database (other models)
+  - key-value database (session)
+  - document database (activity)
   - search engine (search)
   - web server
   - message broker
