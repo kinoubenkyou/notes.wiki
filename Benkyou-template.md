@@ -1,11 +1,8 @@
 - goal: learn different languages, frameworks and libraries
 
 - deliverables:
-  - ?
-    - switch organization -> switch organization done
-
   - public
-    - create -> create done
+    - sign up -> sign up done
     - sign in -> sign in done
     - sign out -> sign out done
     - start reset password
@@ -22,6 +19,7 @@
       - -> read
       - -> expired email verification
     - change password -> change password done
+    - switch organization -> switch organization done
 
   - organization
     - read
