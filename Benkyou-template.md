@@ -12,7 +12,7 @@
     - switch organization -> read organization
     - verify email
       - -> read
-      - -> expired_email_verification
+      - -> expired email verification
     - start verify email -> start verify email done
     - reset password -> reset password done
     - start reset password -> start reset password done
