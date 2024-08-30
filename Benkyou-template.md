@@ -7,9 +7,9 @@
     - read
     - update -> read
     - delete -> delete done
-    - sign in -> read
+    - sign in -> sign in done
     - sign out -> sign out done
-    - switch organization -> read organization
+    - switch organization -> switch organization done
     - verify email
       - -> read
       - -> expired email verification
