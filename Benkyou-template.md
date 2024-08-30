@@ -1,24 +1,22 @@
 - goal: learn different languages, frameworks and libraries
 
 - deliverables:
-  - public
-    - sign up -> sign up done
-    - sign in -> sign in done
-    - sign out -> sign out done
-    - start reset password
-      - -> start reset password done
-      - -> unverified email
-    - reset password -> reset password done
-
   - user
+    - create -> create done
     - read
     - update -> read
     - delete -> delete done
+    - sign in -> sign in done
+    - sign out -> sign out done
+    - change password -> change password done
     - start verify email -> start verify email done
     - verify email
       - -> read
       - -> expired email verification
-    - change password -> change password done
+    - start reset password
+      - -> start reset password done
+      - -> unverified email
+    - reset password -> reset password done
     - switch organization -> switch organization done
 
   - organization
