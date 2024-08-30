@@ -1,29 +1,35 @@
 - goal: learn different languages, frameworks and libraries
 
 - deliverables:
+  - ?
+    - switch organization -> switch organization done
+
+  - public
+    - create -> create done
+    - sign in -> sign in done
+    - sign out -> sign out done
+    - start reset password
+      - -> start reset password done
+      - -> unverified email
+    - reset password -> reset password done
 
   - user
-    - create -> create done
     - read
     - update -> read
     - delete -> delete done
-    - sign in -> sign in done
-    - sign out -> sign out done
-    - switch organization -> switch organization done
+    - start verify email -> start verify email done
     - verify email
       - -> read
       - -> expired email verification
-    - start verify email -> start verify email done
-    - reset password -> reset password done
-    - start reset password -> start reset password done
     - change password -> change password done
 
   - organization
     - read
     - update -> read
-    - activity
-      - create -> list
-      - list
+
+  - organization's activities
+    - create -> list
+    - list
 
   - user's staff invitations
     - list
@@ -40,18 +46,19 @@
     - create -> list
     - list
     - delete -> list
-    - activity
-      - create -> list
-      - list
     - import -> list
+  - organization's staff invitation activities
+    - create -> list
+    - list
 
   - organization's staff requests
     - list
     - accept -> list
     - deny -> list
-    - activity
-      - create -> list
-      - list
+
+  - organization's staff request activities
+    - create -> list
+    - list
 
   - chat
     - ...
