@@ -9,10 +9,8 @@
     - sign in -> sign in done
     - sign out -> sign out done
     - change password -> change password done
-    - start verify email -> start verify email done
-    - verify email
-      - -> read
-      - -> expired email verification
+    - start verify email
+    - verify email -> read
     - start reset password
       - -> start reset password done
       - -> unverified email
