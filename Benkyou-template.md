@@ -22,7 +22,7 @@
     - update -> read
 
   - organization's activities
-    - create -> list
+    - create
     - list
 
   - user's staff invitations
@@ -42,7 +42,7 @@
     - delete -> list
     - import -> list
   - organization's staff invitation activities
-    - create -> list
+    - create
     - list
 
   - organization's staff requests
@@ -51,7 +51,7 @@
     - deny -> list
 
   - organization's staff request activities
-    - create -> list
+    - create
     - list
 
   - chat
