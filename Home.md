@@ -9,7 +9,7 @@ TODO
 - SQL - Lock
 - Redis - Distributed lock
 - Caching
-- Data resilence
+- Data resilience
 - Testing - Functional
 - Testing - Unit
 - Testing - Mock
