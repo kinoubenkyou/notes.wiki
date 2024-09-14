@@ -1,11 +1,6 @@
 TODO
 
-- ???
-  - message queue
-  - message broker
-  - client
-  - publish/subscribe pattern
-  - event stream
+- Kafka
 - SQL - Lock
 - Redis - Distributed lock
 - Caching
