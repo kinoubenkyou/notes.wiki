@@ -13,11 +13,11 @@
     - reset password
     - sign in
     - sign out
-    - switch organization
 
   - organization
     - read
     - update
+    - switch <- user sign in
 
   - organization's activities
     - create <- organization update
