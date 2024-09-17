@@ -11,6 +11,7 @@ TODO
 - Data resilience
   - Pesistance mode
   - Backup
-- Testing - Functional
-- Testing - Unit
-- Testing - Mock
+- Testing
+  - Functional
+  - Unit
+  - Mock
