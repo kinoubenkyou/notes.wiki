@@ -9,6 +9,8 @@ TODO
   - App
   - Database
 - Data resilience
+  - Pesistance mode
+  - Backup
 - Testing - Functional
 - Testing - Unit
 - Testing - Mock
