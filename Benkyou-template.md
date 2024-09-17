@@ -2,56 +2,59 @@
 
 - deliverables:
   - user
-    - create -> create done
+    - create
     - read
-    - update -> read
-    - delete -> delete done
-    - sign in -> sign in done
-    - sign out -> sign out done
-    - change password -> change password done
-    - start verify email
-    - verify email -> read
-    - start reset password
-      - -> start reset password done
-      - -> unverified email
-    - reset password -> reset password done
-    - switch organization -> switch organization done
+    - update
+    - delete
+    - change password
+    - start verify email <- create
+    - verify email
+    - start reset password -> unverified email
+    - reset password
+    - sign in
+    - sign out
+    - switch organization
 
   - organization
     - read
-    - update -> read
+    - update
 
   - organization's activities
-    - create
+    - create <- organization update
     - list
 
   - user's staff invitations
     - list
-    - accept -> list
-    - deny -> list
+    - accept
+    - deny
 
   - user's staff requests
-    - create -> list
+    - create
     - list
-    - delete -> list
-    - import -> list
+    - delete
+    - import
 
   - organization's staff invitations
-    - create -> list
+    - create
     - list
-    - delete -> list
-    - import -> list
+    - delete
+    - import
   - organization's staff invitation activities
     - create
+      - <- organization's staff invitations create
+      - <- organization's staff invitations delete
+      - <- organization's staff invitations import
     - list
 
   - organization's staff requests
     - list
-    - accept -> list
-    - deny -> list
+    - accept
+    - deny
 
   - organization's staff request activities
     - create
+      - <- organization's staff requests accept
+      - <- organization's staff requests deny
     - list
 
   - chat
