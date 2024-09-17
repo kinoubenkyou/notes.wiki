@@ -6,13 +6,13 @@
     - read
     - update
     - delete
+    - sign in
+    - sign out
     - change password
     - start verify email <- create
     - verify email
     - start reset password -> unverified email
     - reset password
-    - sign in
-    - sign out
 
   - organization
     - read
