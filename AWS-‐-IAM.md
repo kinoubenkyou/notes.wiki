@@ -1,8 +1,8 @@
 Users, groups and roles
 - Each account can create many IAM users
-- Each account can create many IAM groups
+- Can create many IAM groups
 - Can add IAM users to multiple IAM groups
-- Each account can create many roles
+- Can create many roles
 
 Policies
 - Each account can create many policies
