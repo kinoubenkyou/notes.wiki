@@ -1,0 +1,3 @@
+- Each account can create 1 organization and become the only management account
+- Can create and nest OUs under the organization root or another single OU
+- Can add other accounts as member accounts to the organization root or a single OU
