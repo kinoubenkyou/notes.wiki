@@ -66,7 +66,10 @@
 - each deliverable:
   - model
   - controller (with authorization, cache)
-    - list (with filter, sort, pagination)
+    - list
+      - sort
+      - pagination
+      - filter
     - create/update (with validation)
   - view
   - functional test
