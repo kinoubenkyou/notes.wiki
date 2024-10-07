@@ -17,7 +17,7 @@
   - organization
     - read
     - update
-    - switch
+    - switch -> read
 
   - organization's activities
     - create <- organization update
