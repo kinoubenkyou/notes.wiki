@@ -6,7 +6,7 @@
     - read
     - update
     - delete
-    - sign in
+    - sign in -> read
     - sign out
     - change password
     - start verify email <- create
@@ -17,7 +17,7 @@
   - organization
     - read
     - update
-    - switch <- user sign in
+    - switch
 
   - organization's activities
     - create <- organization update
