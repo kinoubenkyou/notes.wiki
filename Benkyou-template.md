@@ -11,7 +11,7 @@
     - change password
     - start verify email <- create
     - verify email
-    - start reset password -> unverified email
+    - start reset password
     - reset password
 
   - organization
