@@ -1,7 +1,13 @@
+1. Start from `main`
+
 ```shell
 git fetch origin
 git checkout main
 git status
+```
+
+
+```shell
 # make sure main is up to date with origin/main
 git branch <feature>
 git checkout <feature>
