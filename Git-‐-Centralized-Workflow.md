@@ -18,15 +18,14 @@ git fetch origin
 git rebase origin/main
 ```
 
-4. Resolve conflicts
-5. Finish rebasing
+4. Resolve conflicts and finish rebasing
 
 ```shell
 git add <file>
 git rebase --continue
 ```
 
-6. Push to `origin`
+5. Push to `origin`
 
 ```shell
 git push origin main
