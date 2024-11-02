@@ -1,34 +1,67 @@
-1. Start from `main`
+1. Create a new branch from `main`
 
 ```shell
-git fetch origin
 git checkout main
-git status
-```
-
-
-```shell
-# make sure main is up to date with origin/main
 git branch <feature>
 git checkout <feature>
-# work on <file>
+```
+
+2. Make and commit changes
+
+```shell
 git add <file>
 git commit
+```
+
+3. Push the branch for other developers to review
+
+```shell
 git push origin feature
-# other developers review the diff between <feature> and main
+```
+
+4. Make and commit changes based on code review
+
+```shell
+git add <file>
+git commit
+```
+
+5. Rebase changes of other developers
+
+```shell
 git fetch origin
 git rebase origin/<feature>
-# work on <file> based on code review
-git add <file>
-git commit
+```
+
+6. Push the branch again for other developers to approve
+
+```shell
 git push origin feature
-# other developers approve the diff between <feature> and main
+```
+
+7. Update `main`
+
+```shell
 git checkout main
 git fetch origin
 git rebase origin/main
+```
+
+8. Merge `feature` into `main`
+
+```shell
 git merge <feature>
-# resolve conflict on <file>
+```
+
+9. Resolve conflicts and finish merging
+
+```shell
 git add <file>
 git merge --continue
+```
+
+10. Push to `origin`
+
+```shell
 git push origin main
 ```
