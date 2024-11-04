@@ -4,10 +4,8 @@ Centralized Workflow:
 
 Feature Branch Workflow:
 
-- Also has `main` branch but only for release
-- For each feature, a feature branch is branched from `main`
-- Changes are committed only to feature branches
-- When the features are done, feature branches are merged to `main`
+- Has multiple `feature` branches that branched from `main`
+- Changes are commited to `feature` and then merged to `main`
 
 Gitflow Workflow:
 
