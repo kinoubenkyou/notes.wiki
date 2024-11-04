@@ -1,6 +1,7 @@
 Centralized Workflow:
 
-- All changes are committed to a single `main` branch
+- Has a single `main` branch
+- All changes are committed to `main`
 
 Feature Branch Workflow:
 
