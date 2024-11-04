@@ -20,3 +20,7 @@ Gitflow Workflow:
 - Release changes are committed to `release`s and then merged to `main` and `develop`
 - Allows pre-production environment through `develop`
 - Separates changes dedicated for features, hotfixes and releases from each others
+
+Forking Workflow:
+
+Trunk-based Workflow:
