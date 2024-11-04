@@ -4,16 +4,18 @@ Centralized Workflow:
 
 Feature Branch Workflow:
 
-- Has multiple `feature` branches that branched from `main`
-- Changes are commited to `feature` and then merged to `main`
+- Has multiple `feature`s that branched from `main`
+- Changes are committed to `feature`s and then merged to `main`
+- Separates development from release
+- Encapsulates development in branches, make code review easier
 
 Gitflow Workflow:
 
-- Has `develop` branch beside `main` branch
-- Also has feature branches, but branches from and merges to `develop`
-- For each release, a release branch is branched from `develop`
-- Release-related changes are committed only to release branches
-- When releases are ready, release branches are merged to both `main` and `develop`
-- For each hotfix, a hotfix branch is branched from `main`
-- Hotfix changes are committed only to hotfix branches
-- When hotfixes are done, hotfix branches are merged to `main`
+- Has multiple `feature` branches that branched from `develop`
+- Feature changes are committed to `feature`es and then merged to `develop`
+- Has multiple `hotfix` branches that branched from `main`
+- Hotfix changes are committed to `hotfix`es and then merged to `main` and `develop`
+- Has multiple `release` branches that branched from `develop`
+- Release changes are committed to `release`s and then merged to `main` and `develop`
+- Allows pre-production environment through `develop`
+- Separates changes dedicated for features, hotfixes and releases from each others
