@@ -26,5 +26,5 @@ Forking Workflow:
 
 - Is used beside Feature Branch or Gitflow workflow
 - `feature` branches are branched from separated remote repositories
-- `remote/features` are pulled to `main`/`develop`
+- `remote/features` are pulled to `main` or `develop`
 - Allows contributors without write access
