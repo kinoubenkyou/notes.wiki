@@ -6,7 +6,7 @@ Centralized workflow:
 
 Feature branch workflow:
 
-- Has multiple `feature`s that branched from `main`
+- Has multiple `feature` branches that branched from `main`
 - Changes are committed to `features` and then merged to `main`
 - Separates development from release
 - Encapsulates development in branches
