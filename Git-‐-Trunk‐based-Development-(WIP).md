@@ -1,0 +1,5 @@
+- Has a single branch referred as the trunk
+- Commits directly to the trunk or to `feature` branches
+- `features` are branched from and merged back to the trunk every 1-2 days
+- Releases directly from the trunk or from `release` branches
+- `releases` are branched from and cherry-pick commits the trunk
