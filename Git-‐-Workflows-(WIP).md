@@ -1,17 +1,17 @@
-Centralized Workflow:
+Centralized workflow:
 
 - Has a single `main` branch
 - All changes are committed to `main`
 - Allows centralized code base
 
-Feature Branch Workflow:
+Feature branch workflow:
 
 - Has multiple `feature`s that branched from `main`
 - Changes are committed to `features` and then merged to `main`
 - Separates development from release
 - Encapsulates development in branches
 
-Gitflow Workflow:
+Gitflow workflow:
 
 - Has multiple `feature` branches that branched from `develop`
 - Feature changes are committed to `features` and then merged to `develop`
@@ -24,6 +24,7 @@ Gitflow Workflow:
 
 Forking Workflow:
 
+- Is used beside Feature Branch or Gitflow workflow
 - `feature` branches are branched from separated remote repositories
 - `remote/features` are pulled to `main`/`develop`
 - Allows contributors without write access
