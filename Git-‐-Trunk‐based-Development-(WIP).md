@@ -3,3 +3,4 @@
 - `features` or `hotfixes` are branched from and merged back to the trunk every 1-2 days
 - Releases directly from the trunk or from `release` branches
 - `releases` are branched from and cherry-pick hotfix commits the trunk
+- Cutting branches means branching from the trunk
