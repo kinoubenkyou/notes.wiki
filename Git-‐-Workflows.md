@@ -28,5 +28,3 @@ Forking Workflow:
 - `feature` branches are branched from separated remote repositories
 - `remote/features` are pulled to `main`/`develop`
 - Allows contributors without write access
-
-Trunk-based Workflow:
