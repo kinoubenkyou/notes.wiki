@@ -7,24 +7,25 @@ Centralized workflow:
 Feature branch workflow:
 
 - Has multiple `feature` branches that branched from `main`
-- Changes are committed to `features` and then merged to `main`
+- Changes are committed to `feature` branches and then merged to `main`
 - Separates development from release
 - Encapsulates development in branches
 
 Gitflow workflow:
 
 - Has multiple `feature` branches that branched from `develop`
-- Feature changes are committed to `features` and then merged to `develop`
+- Feature changes are committed to `feature` branches and then merged to `develop`
 - Has multiple `hotfix` branches that branched from `main`
-- Hotfix changes are committed to `hotfixes` and then merged to `main` and `develop`
+- Hotfix changes are committed to `hotfix` branches and then merged to `main` and `develop`
 - Has multiple `release` branches that branched from `develop`
-- Release changes are committed to `releases` and then merged to `main` and `develop`
+- Release changes are committed to `release` branches and then merged to `main` and `develop`
 - Allows pre-production environment through `develop`
 - Separates changes dedicated for features, hotfixes and releases from each others
 
 Forking Workflow:
 
 - Is used beside Feature Branch or Gitflow workflow
-- `feature` branches are branched from separated remote repositories
-- `remote/features` are pulled to `main` or `develop`
+- The official repository is copied into a new `forked` repository
+- `forked/feature` branches are branched from `forked/main` or `forked/develop` branch
+- `forked/feature` branches are pulled to the official repository's `main` or `develop`
 - Allows contributors without write access
