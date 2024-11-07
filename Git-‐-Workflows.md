@@ -1,17 +1,17 @@
-[Centralized workflow](www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow):
+[Centralized workflow](https://www.atlassian.com/git/tutorials/comparing-workflows):
 
 - Has a single `main` branch
 - All changes are committed to `main`
 - Allows centralized code base
 
-Feature branch workflow:
+[Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow):
 
 - Has multiple `feature` branches that branched from `main`
 - Changes are committed to `feature` branches and then merged to `main`
 - Separates development from release
 - Encapsulates development in branches
 
-Gitflow workflow:
+[Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow):
 
 - Has multiple `feature` branches that branched from `develop`
 - Feature changes are committed to `feature` branches and then merged to `develop`
@@ -22,7 +22,7 @@ Gitflow workflow:
 - Allows pre-production environment through `develop`
 - Separates changes dedicated for features, hotfixes and releases from each others
 
-Forking Workflow:
+[Forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow):
 
 - Is used beside Feature Branch or Gitflow workflow
 - The official repository is copied into a new `forked` repository
@@ -30,7 +30,7 @@ Forking Workflow:
 - `forked/feature` branches are pulled to the official repository's `main` or `develop`
 - Allows contributors without write access to the official repositories
 
-Trunk-based Development:
+[Trunk-based Development](https://trunkbaseddevelopment.com):
 
 - Has a single branch referred as the trunk
 - Branching from the trunk is referred as cutting branches
