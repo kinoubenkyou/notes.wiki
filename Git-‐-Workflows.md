@@ -4,7 +4,7 @@
 - All changes are committed to `main`
 - Allows centralized code base
 
-[Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow):
+[Feature Branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow):
 
 - Has multiple `feature` branches that branched from `main`
 - Changes are committed to `feature` branches and then merged to `main`
