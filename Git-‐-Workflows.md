@@ -1,4 +1,4 @@
-Centralized workflow:
+[Centralized workflow](www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow):
 
 - Has a single `main` branch
 - All changes are committed to `main`
