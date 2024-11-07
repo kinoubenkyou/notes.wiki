@@ -1,0 +1,3 @@
+- Has a single `main` branch
+- All changes are committed to `main`
+- Allows centralized code base
