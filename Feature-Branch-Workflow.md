@@ -1,0 +1,4 @@
+- Has multiple `feature` branches that branched from `main`
+- Changes are committed to `feature` branches and then merged to `main`
+- Separates development from release
+- Encapsulates development in branches
