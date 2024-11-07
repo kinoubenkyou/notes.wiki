@@ -29,3 +29,12 @@ Forking Workflow:
 - `forked/feature` branches are branched from `forked/main` or `forked/develop` branch
 - `forked/feature` branches are pulled to the official repository's `main` or `develop`
 - Allows contributors without write access to the official repositories
+
+Trunk-based Development:
+
+- Has a single branch referred as the trunk
+- Branching from the trunk is referred as cutting branches
+- Commits directly to the trunk or to `feature` or `hotfix` branches
+- `features` or `hotfixes` are branched from and merged to the trunk every 1-2 days
+- Releases directly from the trunk or from `release` branches
+- `releases` are branched from and cherry-pick hotfix commits the trunk
