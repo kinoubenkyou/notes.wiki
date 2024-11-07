@@ -28,4 +28,4 @@ Forking Workflow:
 - The official repository is copied into a new `forked` repository
 - `forked/feature` branches are branched from `forked/main` or `forked/develop` branch
 - `forked/feature` branches are pulled to the official repository's `main` or `develop`
-- Allows contributors without write access
+- Allows contributors without write access to the official repositories
