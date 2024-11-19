@@ -4,7 +4,9 @@ task is like the container set on a host
 service is 
 
 docker swarm: node, service, task, container
+
 k8s: node, pod, container
+
 ecs: cluster, task, container
 
 ```
