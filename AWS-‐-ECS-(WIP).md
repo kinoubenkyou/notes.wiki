@@ -1,7 +1,7 @@
 EC2 launch-template specifies
 
-- 1 AMI
-- 1 instance type
+- 1 AMI (OS-architecture)
+- 1 instance type (CPU, memory)
 - 1 subnet
 - 1 key pair
 - security groups
