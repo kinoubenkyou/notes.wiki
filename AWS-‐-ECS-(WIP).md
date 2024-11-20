@@ -30,3 +30,20 @@ Task-definition specifies
   - entry point
   - command
   - working dir
+
+Cluster specifies
+
+- the default capacity provider specs
+  - 1 auto-scaling-group
+
+Run task specifies
+
+- 1 cluster
+- capacity providers' spec
+  - capacity provider
+  - base
+  - weight
+- 1 task definition
+- desirded task
+- min running tasks %
+- max running tasks %
