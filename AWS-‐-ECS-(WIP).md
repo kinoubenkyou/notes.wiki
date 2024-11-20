@@ -7,10 +7,26 @@ EC2 launch-template specifies
 - security groups
 - EBS volumes
 
-Auto-scaling-group specifies
+EC2 auto-scaling-group specifies
 - 1 launch-template
 - 1 VPC
 - subnets
 - desired capa
 - scaling min, max capa
 - min, max replacement %
+
+Task-definition specifies
+
+- 1 OS-architecture
+- CPU size
+- memory size
+- containers' specs
+  - image
+  - port, protocol, app protocol
+  - CPU
+  - GPU
+  - memore hard, soft limit
+  - env variables
+  - entry point
+  - command
+  - working dir
