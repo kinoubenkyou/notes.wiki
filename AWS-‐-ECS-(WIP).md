@@ -1,24 +1,3 @@
-capability provider defines hosts (through auto scaling groups and launch templates in case of EC2)
-task definition is like docker compose file
-task is like the container set on a host
-service is 
+EC2 launch-template specifies 1 AMI, 1 instance type, 1 subnet, 1 key pair, security groups, EBS volumes
 
-docker swarm: node, service, task, container
-
-k8s: node, pod, container
-
-ecs: cluster, task, container
-
-```
-cluster 1-m service
-cluster 1-m task
-cluster 1-m schedule rule
-cluster 1-m capability provider
-
-service 1-m task
-schedule rule 1-m task
-
-task m-1 task definition
-
-task definition 1-m container
-```
+Auto-scaling-group specifies 1 launch-template, 1 VPC, subnets, desired capa, scaling min capa, scaling max capa, min replacement perc, max replacement perc
