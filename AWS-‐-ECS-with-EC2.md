@@ -12,13 +12,10 @@ A service/task selects a task definition to run. A task definition:
 - selects Fargate and/or EC2 as the launch type
 - selects an OS-architecture, CPU and memory
 - selects network mode
-- has many containers
-
-A container:
-
-- selects image url
-- selects a host port, a container port and a protocol
-- has many environment variables
+- has many containers. A container:
+  - selects image url
+  - selects a host port, a container port and a protocol
+  - has many environment variables
 
 An EC2-type capacity providers (of a same cluster) is an unique auto scaling group.
 
