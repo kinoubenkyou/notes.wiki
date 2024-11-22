@@ -27,7 +27,7 @@ An auto scaling group selects a launch template to launch EC2 instances. A launc
 - selects an IAM instance profile
 - gets user data as a shell script
 
-Tasks are automatically allocated to container instances based on the OS-architecture, CPU and memory. Container instances are EC2 instances registered through auto scaling groups and capacity providers with requirements as followed:
+Tasks are automatically allocated to container instances based on the OS-architecture, CPU and memory. Container instances are EC2 instances automatically registered through auto scaling groups and capacity providers with requirements as followed:
 
 - has ECS agents running
 - has `/etc/ecs/ecs.config` with:
