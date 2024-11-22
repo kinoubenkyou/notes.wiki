@@ -20,8 +20,6 @@ A container:
 - selects a host port, a container port and a protocol
 - has many environment variables
 
-Tasks are automatically allocated to container instances based on the OS-architecture, CPU and memory. Container instances are EC2 instances with correct configurations.
-
 An EC2-type capacity providers (of a same cluster) is an unique auto scaling group.
 
 An auto scaling group automatically launches EC2 instances to maintain a number of desired capacity.
@@ -32,10 +30,10 @@ An auto scaling group selects a launch template to launch EC2 instances. A launc
 - selects an IAM instance profile
 - gets user data as a shell script
 
-Container instances require:
+Tasks are automatically allocated to container instances based on the OS-architecture, CPU and memory. Container instances are EC2 instances registered through auto scaling groups and capacity providers with requirements as followed:
 
-- ECS agents running
-- `/etc/ecs/ecs.config` with:
+- has ECS agents running
+- has `/etc/ecs/ecs.config` with:
   - `ECS_CLUSTER=<cluster_name>`
   - `ECS_ENABLE_AWSLOGS_EXECUTIONROLE_OVERRIDE=true`
 
