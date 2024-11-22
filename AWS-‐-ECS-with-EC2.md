@@ -53,5 +53,5 @@ EOF
 
 - Launch template IAM instance profile requires `AmazonEC2ContainerServiceforEC2Role` policy to run ECS agents and pull ECR images.
 - Launch template AMI must be ecs-optimized to run ECS agents.
-- Task execution role requires permission to `getParameters` permission to access System Manager Parameter Store.
+- Task execution role requires permission to `ssm:GetParameters` permission to access System Manager Parameter Store.
 - `awsvpc` network mode doesn't allow specifying host ports, thus no access through host (select `bridge` instead for host ports).
