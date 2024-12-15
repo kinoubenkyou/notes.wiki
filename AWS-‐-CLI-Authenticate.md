@@ -18,6 +18,12 @@ CLI default output format [None]: json
 CLI profile name [123456789011_ReadOnly]: <profie_name>
 ```
 
+List profiles
+
+```shell
+aws configure list-profiles
+```
+
 Sign in with profile
 
 ```shell
