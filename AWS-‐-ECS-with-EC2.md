@@ -41,7 +41,7 @@ Caveats:
 ```shell
 #!/bin/bash
 cat <<'EOF' >> /etc/ecs/ecs.config
-ECS_CLUSTER=homnayangi
+ECS_CLUSTER=<cluster-name>
 ECS_ENABLE_AWSLOGS_EXECUTIONROLE_OVERRIDE=true
 EOF
 ```
