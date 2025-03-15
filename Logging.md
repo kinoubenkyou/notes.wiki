@@ -1,4 +1,6 @@
-# AWS ECS - django logging flow:
+# AWS ECS - django
+
+Flow:
 
 1. `django.server` python logger
 2. `logging.StreamHandler` python handler
