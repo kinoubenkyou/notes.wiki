@@ -1,4 +1,4 @@
-# AWS ECS - django
+# AWS ECS - Django
 
 Flow:
 
