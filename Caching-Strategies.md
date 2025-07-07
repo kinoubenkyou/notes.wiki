@@ -9,3 +9,4 @@
 - When a server writes to the database, it also writes to the cache
 - Cost more cache memory as all data is cached until expired
 - All requests have better response time
+- Can reduce cache time-to-live to reduce memory, but this increases cache miss and thus increase response time
