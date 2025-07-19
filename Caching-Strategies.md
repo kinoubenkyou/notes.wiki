@@ -1,12 +1,64 @@
-[Cache-aside](https://docs.aws.amazon.com/whitepapers/latest/database-caching-strategies-using-redis/caching-patterns.html#cache-aside-lazy-loading):
+Cache-aside strategy:
 
-- When there's cache miss and a server reads from the database, it also writes to the cache
-- Better cache memory as only requested data is cached
-- Initial requests have longer response time
+```mermaid
+sequenceDiagram
+    participant C as cache
+    participant A as application
+    participant D as database
+    A->>C: read
+    activate C
+    C-->>A: cache miss
+    deactivate C
+    A->>D: read
+    activate D
+    D-->>A: data
+    deactivate D
+    A->>C: write
+```
 
-[Write-Through](https://docs.aws.amazon.com/whitepapers/latest/database-caching-strategies-using-redis/caching-patterns.html#write-through):
+Read-through strategy:
 
-- When a server writes to the database, it also writes to the cache
-- Cost more cache memory as all data is cached until expired
-- All requests have better response time
-- Can reduce cache time-to-live to reduce memory, but this increases cache miss and thus increase response time
+```mermaid
+sequenceDiagram
+    participant A as application
+    participant C as cache
+    participant D as database
+    A->>C: read
+    activate C
+    C->>D: read
+    activate D
+    D-->>C: data
+    deactivate D
+    C-->>A: data
+    deactivate C
+```
+
+Write-through strategy:
+
+```mermaid
+sequenceDiagram
+    participant A as application
+    participant C as cache
+    participant D as database
+    A->>C: write
+    activate C
+    C->>D: write
+    deactivate C
+    A->>C: write
+    activate C
+    C->>D: write
+    deactivate C
+```
+
+Write-behind strategy:
+
+```mermaid
+sequenceDiagram
+    participant A as application
+    participant C as cache
+    participant D as database
+    A->>C: write
+    A->>C: write
+    A->>C: write
+    C->>D: write
+```
