@@ -23,12 +23,16 @@ sequenceDiagram
     participant A as application
     participant C as cache
     participant D as database
-    A->>C: read
+    A->>C: read (cache miss)
     activate C
     C->>D: read
     activate D
     D-->>C: data
     deactivate D
+    C-->>A: data
+    deactivate C
+    A->>C: read (cache hit)
+    activate C
     C-->>A: data
     deactivate C
 ```
